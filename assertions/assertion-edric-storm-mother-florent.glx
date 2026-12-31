@@ -1,9 +1,10 @@
 assertions:
     assertion-edric-storm-mother-florent:
         subject:
-            person: person-edric-storm
-        property: parent
-        value: person-delena-florent
+            relationship: rel-pc-delena-florent-edric-storm
+        participant:
+            person: person-delena-florent
+            role: parent
         confidence: high
         status: proven
         citations:

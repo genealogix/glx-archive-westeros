@@ -1,9 +1,10 @@
 assertions:
     assertion-tommen-father-actual:
         subject:
-            person: person-tommen-baratheon
-        property: parent
-        value: person-jaime-lannister
+            relationship: rel-pc-jaime-lannister-tommen-baratheon
+        participant:
+            person: person-jaime-lannister
+            role: parent
         confidence: high
         status: proven
         citations:

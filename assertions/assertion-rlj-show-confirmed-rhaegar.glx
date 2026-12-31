@@ -1,9 +1,10 @@
 assertions:
-    assertion-rlj-show-confirmed:
+    assertion-rlj-show-confirmed-rhaegar:
         subject:
-            person: person-jon-snow
-        property: parent
-        value: person-rhaegar-targaryen and person-lyanna-stark
+            relationship: rel-pc-rhaegar-targaryen-jon-snow
+        participant:
+            person: person-rhaegar-targaryen
+            role: parent
         confidence: high
         status: proven
         citations:

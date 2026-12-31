@@ -1,9 +1,10 @@
 assertions:
     assertion-ramsay-bolton-parentage:
         subject:
-            person: person-ramsay-bolton
-        property: parent
-        value: person-roose-bolton
+            relationship: rel-pc-roose-bolton-ramsay-bolton
+        participant:
+            person: person-roose-bolton
+            role: parent
         confidence: high
         status: proven
         citations:

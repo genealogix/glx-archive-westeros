@@ -350,20 +350,22 @@ repositories:
 assertions:
   assertion-joffrey-father-official:
     subject:
-      person: person-joffrey-baratheon
-    property: parent
-    value: person-robert-baratheon
+      relationship: rel-pc-robert-baratheon-i-joffrey-baratheon
+    participant:
+      person: person-robert-baratheon-i
+      role: parent
     citations:
-      - citation-agot-appendix-baratheon
+      - citation-agot-appendix
     confidence: low
     status: disproven
     notes: "Officially recorded as Robert's son. Disproven by Ned Stark's investigation and Stannis's letter."
 
   assertion-joffrey-father-actual:
     subject:
-      person: person-joffrey-baratheon
-    property: parent
-    value: person-jaime-lannister
+      relationship: rel-pc-jaime-lannister-joffrey-baratheon
+    participant:
+      person: person-jaime-lannister
+      role: parent
     citations:
       - citation-agot-eddard-xii
       - citation-acok-jon-i-stannis-letter
@@ -373,6 +375,12 @@ assertions:
 ```
 
 ### Participant Assertions
+
+**Kinship is a relationship, never a person property.** Evidence for a parent, spouse or sibling goes on the relationship that records the link, with the parent, spouse or sibling as `participant:`. Never write `property: parent`, `property: spouse` or `property: sibling` on a person: those are not person properties, and the evidence would not reach the relationship.
+
+- One assertion names one participant. A passage that names both parents becomes two assertions, one per parent-child relationship.
+- If the relationship does not exist yet, create it first.
+- For a rival theory you do not want drawn in the family tree, assert the rival parent as a `participant:` on the existing relationship (see `assertion-tyrion-is-aerys-son`).
 
 For event/relationship participation, use `participant:` instead of `property:`/`value:` — they are **mutually exclusive** per the GLX spec.
 
@@ -593,7 +601,7 @@ Create person entities for each family member, then link them with relationship 
 ```
 1. Create person entities for each family member
 2. Create marriage relationship between spouses (with marriage event if known)
-3. Create parent-child relationships for each child
+3. Create one parent-child relationship per parent and child, and point the parentage evidence at it with a `participant:` assertion
 4. Create birth events for children if dates/places are known
 5. For non-standard relationships (wards, bastards, sworn swords), use the appropriate type
 6. Create source/citation/assertion chain for the evidence
@@ -655,7 +663,7 @@ Perfect for GoT where unreliable narrators and political deception are everywher
 3. Set confidence and status based on the weight of evidence
 4. Cite different sources for each competing claim
 5. Use assertion notes to explain the reasoning
-6. Link assertions to the same person/property so the conflict is visible
+6. Make the conflict visible: same person and property for a property claim, the parent-child relationships of the same child for a parentage claim
 7. Commit: "Add competing assertions for [fact] — [claim1] vs [claim2]"
 ```
 
@@ -700,7 +708,7 @@ When the archive needs a type not yet defined.
 8. **Use descriptive IDs** — `person-walder-frey` is better than `person-a1b2c3d4`
 9. **Track novel vs. show canon** — always note which canon a fact comes from; they are not interchangeable
 10. **Disambiguate carefully** — GoT reuses names heavily (Walder, Aegon, Brandon); use aliases, titles, or dates in IDs to distinguish
-11. **Use `participant:` for event/relationship participation** — `participant` and `property`/`value` are mutually exclusive per the GLX spec. Never use `property: participants`.
+11. **Use `participant:` for event/relationship participation** — `participant` and `property`/`value` are mutually exclusive per the GLX spec. Never use `property: participants`, `property: parent`, `property: spouse` or `property: sibling`.
 12. **Keep vocabulary entries reusable** — don't create hyper-specific properties like `lysa_last_words`. Narrative details belong in `notes`.
 13. **Check the GLX spec** — read the spec directly from the GLX repo (`specification/` directory) or fetch from genealogix.io rather than guessing field names or structures.
 

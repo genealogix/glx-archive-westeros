@@ -1,0 +1,8 @@
+relationships:
+    rel-pc-khal-drogo-rhaego:
+        type: parent_child
+        participants:
+            - person: person-khal-drogo
+              role: parent
+            - person: person-rhaego
+              role: child

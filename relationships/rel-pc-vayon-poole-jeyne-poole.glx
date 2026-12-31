@@ -1,0 +1,8 @@
+relationships:
+    rel-pc-vayon-poole-jeyne-poole:
+        type: parent_child
+        participants:
+            - person: person-vayon-poole
+              role: parent
+            - person: person-jeyne-poole
+              role: child

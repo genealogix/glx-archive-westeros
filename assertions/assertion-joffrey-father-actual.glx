@@ -1,9 +1,10 @@
 assertions:
     assertion-joffrey-father-actual:
         subject:
-            person: person-joffrey-baratheon
-        property: parent
-        value: person-jaime-lannister
+            relationship: rel-pc-jaime-lannister-joffrey-baratheon
+        participant:
+            person: person-jaime-lannister
+            role: parent
         confidence: high
         status: proven
         citations:

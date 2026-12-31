@@ -1,9 +1,10 @@
 assertions:
     assertion-joffrey-father-official:
         subject:
-            person: person-joffrey-baratheon
-        property: parent
-        value: person-robert-baratheon-i
+            relationship: rel-pc-robert-baratheon-i-joffrey-baratheon
+        participant:
+            person: person-robert-baratheon-i
+            role: parent
         confidence: low
         status: disproven
         citations:

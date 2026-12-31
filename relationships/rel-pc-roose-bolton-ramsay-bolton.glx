@@ -1,6 +1,6 @@
 relationships:
     rel-pc-roose-bolton-ramsay-bolton:
-        type: bastard_parent
+        type: parent_child
         participants:
             - person: person-roose-bolton
               role: parent

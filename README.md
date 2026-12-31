@@ -17,10 +17,10 @@ The ASOIAF universe is an ideal stress-test for a genealogical data format:
 
 | Entity | Count | Description |
 |--------|------:|-------------|
-| [Persons](https://genealogix.io/specification/4-entity-types/person) | 792 | Characters across 73+ houses and surnames |
+| [Persons](https://genealogix.io/specification/4-entity-types/person) | 793 | Characters across 73+ houses and surnames |
 | [Events](https://genealogix.io/specification/4-entity-types/event) | 986 | Births, deaths, battles, executions, coronations, rebellions, and more |
-| [Relationships](https://genealogix.io/specification/4-entity-types/relationship) | 822 | Parent-child, marriage, betrothal, ward, sworn sword, and political bonds |
-| [Assertions](https://genealogix.io/specification/4-entity-types/assertion) | 1,929 | Source-backed conclusions with full evidence chains |
+| [Relationships](https://genealogix.io/specification/4-entity-types/relationship) | 827 | Parent-child, marriage, betrothal, ward, sworn sword, and political bonds |
+| [Assertions](https://genealogix.io/specification/4-entity-types/assertion) | 1,932 | Source-backed conclusions with full evidence chains |
 | [Citations](https://genealogix.io/specification/4-entity-types/citation) | 269 | Specific chapter, episode, and appendix references |
 | [Places](https://genealogix.io/specification/4-entity-types/place) | 107 | Castles, cities, kingdoms, regions, landmarks, rivers |
 | [Sources](https://genealogix.io/specification/4-entity-types/source) | 11 | Novels, companion books, HBO series, author statements |
@@ -90,7 +90,7 @@ Jon Snow's parentage (R+L=J) shows parallel evidence tracks:
 - **Book evidence** → `confidence: medium, status: supported` (extensive circumstantial evidence, not yet explicitly stated)
 - **Show evidence** → `confidence: high, status: proven` (S06E10 and S07E07 directly confirm it)
 
-Both assertions reference the same person and property but cite different source types (novel chapters vs. TV episodes).
+Each track has one assertion per parent, on the Rhaegar–Jon and Lyanna–Jon relationships, and cites a different source type (novel chapters vs. TV episodes).
 
 #### Author refutations
 
@@ -144,10 +144,10 @@ place-westeros (continent)
 ## Archive structure
 
 ```
-├── persons/          # One .glx file per character (792 files)
+├── persons/          # One .glx file per character (793 files)
 ├── events/           # Births, deaths, battles, coronations (986 files)
-├── relationships/    # Genealogical and political bonds (822 files)
-├── assertions/       # Source-backed conclusions, evidence chains (1,929 files)
+├── relationships/    # Genealogical and political bonds (827 files)
+├── assertions/       # Source-backed conclusions, evidence chains (1,932 files)
 ├── citations/        # Chapter/episode/appendix references (269 files)
 ├── sources/          # Source records for novels, show, wikis (11 files)
 ├── repositories/     # Source repositories (4 files)
