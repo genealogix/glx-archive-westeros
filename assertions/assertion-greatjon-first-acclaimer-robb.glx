@@ -2,7 +2,7 @@ assertions:
     assertion-greatjon-first-acclaimer-robb:
         subject:
             person: person-greatjon-umber
-        property: role
+        property: description
         value: First lord to declare Robb Stark 'The King in the North'
         confidence: high
         status: proven

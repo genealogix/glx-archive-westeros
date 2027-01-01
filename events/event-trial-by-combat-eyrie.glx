@@ -1,7 +1,7 @@
 events:
     event-trial-by-combat-eyrie:
         title: Trial by Combat at the Eyrie
-        type: trial
+        type: trial_by_combat
         place: place-the-eyrie
         date: "298"
         participants:

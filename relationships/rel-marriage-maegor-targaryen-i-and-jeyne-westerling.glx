@@ -4,6 +4,6 @@ relationships:
         participants:
             - person: person-maegor-targaryen-i
               role: spouse
-            - person: person-jeyne-westerling
+            - person: person-jeyne-westerling-wife-of-maegor
               role: spouse
         start_event: event-marriage-maegor-targaryen-i-and-jeyne-westerling

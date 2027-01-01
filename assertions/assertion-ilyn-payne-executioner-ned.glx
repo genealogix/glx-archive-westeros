@@ -2,7 +2,7 @@ assertions:
     assertion-ilyn-payne-executioner-ned:
         subject:
             person: person-ilyn-payne
-        property: role
+        property: description
         value: executioner at the execution of Eddard Stark
         confidence: high
         status: proven

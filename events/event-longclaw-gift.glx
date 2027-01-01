@@ -1,7 +1,7 @@
 events:
     event-longclaw-gift:
         title: Longclaw Given to Jon Snow
-        type: knighting
+        type: event
         place: place-castle-black
         date: "298"
         participants:

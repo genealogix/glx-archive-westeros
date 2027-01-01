@@ -1,0 +1,17 @@
+persons:
+    person-baelon-the-brave:
+        properties:
+            alias:
+                - value: Baelon the Brave
+                - value: The Spring Prince
+            house: Targaryen
+            name:
+                fields:
+                    given: Baelon
+                    surname: Targaryen
+                value: Baelon Targaryen
+            sex: male
+            title:
+                - value: Prince
+                - value: Hand of the King
+        notes: Son of Jaehaerys I and Queen Alysanne. Died in 101 AC of a burst belly.

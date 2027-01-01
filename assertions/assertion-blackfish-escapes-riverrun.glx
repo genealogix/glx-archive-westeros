@@ -2,7 +2,7 @@ assertions:
     assertion-blackfish-escapes-riverrun:
         subject:
             person: person-brynden-tully-blackfish
-        property: status
+        property: description
         value: Escaped Riverrun by swimming beneath the Water Gate; whereabouts unknown
         confidence: high
         status: proven

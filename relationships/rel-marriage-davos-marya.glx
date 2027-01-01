@@ -1,0 +1,8 @@
+relationships:
+    rel-marriage-davos-marya:
+        type: marriage
+        participants:
+            - person: person-davos-seaworth
+              role: spouse
+            - person: person-marya-seaworth
+              role: spouse

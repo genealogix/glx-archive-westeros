@@ -1,0 +1,13 @@
+assertions:
+    assertion-myrcella-mother-cersei:
+        subject:
+            relationship: rel-pc-cersei-lannister-myrcella-baratheon
+        participant:
+            person: person-cersei-lannister
+            role: parent
+        confidence: high
+        status: proven
+        citations:
+            - citation-agot-eddard-xii
+            - citation-agot-appendix
+        notes: 'AGOT Eddard XII: ''All three are Jaime''s,'' Ned said of Cersei''s children, and Cersei confirmed it in the godswood. Myrcella is one of the three.'

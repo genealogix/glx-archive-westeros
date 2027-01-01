@@ -1,7 +1,7 @@
 events:
     event-bran-reaches-bloodraven:
         title: Bran Reaches the Three-Eyed Crow
-        type: death
+        type: event
         date: "300"
         participants:
             - person: person-brynden-rivers-three-eyed-crow

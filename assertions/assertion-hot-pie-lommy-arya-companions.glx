@@ -2,7 +2,7 @@ assertions:
     assertion-hot-pie-lommy-arya-companions:
         subject:
             person: person-arya-stark
-        property: companions
+        property: description
         value: Hot Pie and Lommy Greenhands travel with Arya in Yoren's party
         confidence: high
         status: proven

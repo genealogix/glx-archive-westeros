@@ -2,7 +2,7 @@ assertions:
     assertion-ramsay-pink-letter:
         subject:
             person: person-jon-snow
-        property: event
+        property: description
         value: Received the Pink Letter from Ramsay Bolton
         confidence: high
         status: proven

@@ -1,9 +1,10 @@
 assertions:
     assertion-asha-marriage-erik-adwd:
         subject:
-            person: person-asha-greyjoy
-        property: description
-        value: Erik Ironmaker
+            relationship: rel-marriage-asha-erik-ironmaker
+        participant:
+            person: person-erik-ironmaker
+            role: spouse
         confidence: high
         status: proven
         citations:

@@ -1,8 +1,8 @@
 events:
     event-andal-invasion:
         title: The Coming of the Andals
-        type: rebellion
-        date: "BEF 2000 BC"
+        type: war
+        date: BEF 2000 BC
         participants:
             - person: person-erreg-the-kinslayer
               role: commander

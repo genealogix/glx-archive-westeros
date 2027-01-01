@@ -2,7 +2,7 @@ assertions:
     assertion-roose-bolton-harrenhal-command:
         subject:
             person: person-roose-bolton
-        property: role
+        property: description
         value: Roose Bolton holds Harrenhal as commander of Robb Stark's forces in the Riverlands, 299 AC
         confidence: high
         status: proven

@@ -1,7 +1,7 @@
 events:
     event-vows-jon-snow:
         title: Jon Snow Takes the Black
-        type: knighting
+        type: event
         place: place-weirwood-grove-beyond-wall
         date: "298"
         participants:

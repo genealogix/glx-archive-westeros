@@ -1,7 +1,7 @@
 events:
     event-cersei-assumes-regency:
         title: Cersei Assumes the Regency
-        type: coronation
+        type: event
         place: place-kings-landing
         date: "300"
         participants:

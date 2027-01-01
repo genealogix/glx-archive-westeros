@@ -1,8 +1,8 @@
 events:
     event-nights-king-reign:
         title: The Reign of the Night's King
-        type: rebellion
-        date: "BEF 6000 BC"
+        type: event
+        date: BEF 6000 BC
         participants:
             - person: person-nights-king
               role: subject

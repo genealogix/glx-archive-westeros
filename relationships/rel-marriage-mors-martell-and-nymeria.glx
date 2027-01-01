@@ -1,0 +1,8 @@
+relationships:
+    rel-marriage-mors-martell-and-nymeria:
+        type: marriage
+        participants:
+            - person: person-mors-martell-husband-of-nymeria
+              role: spouse
+            - person: person-nymeria
+              role: spouse

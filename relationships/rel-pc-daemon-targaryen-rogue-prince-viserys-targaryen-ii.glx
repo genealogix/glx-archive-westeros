@@ -1,0 +1,8 @@
+relationships:
+    rel-pc-daemon-targaryen-rogue-prince-viserys-targaryen-ii:
+        type: parent_child
+        participants:
+            - person: person-daemon-targaryen-rogue-prince
+              role: parent
+            - person: person-viserys-targaryen-ii
+              role: child

@@ -1,7 +1,7 @@
 events:
     event-bran-wakes:
         title: Bran's Awakening
-        type: birth
+        type: event
         place: place-winterfell
         date: "298"
         participants:

@@ -6,7 +6,7 @@ relationships:
               role: spouse
             - person: person-margaery-tyrell
               role: spouse
+        start_event: event-marriage-joffrey-baratheon-and-margaery-tyrell
         properties:
             context: Marriage between the Iron Throne and House Tyrell, sealing the Lannister-Tyrell alliance. Joffrey died at the wedding feast (the Purple Wedding). Never consummated.
             ended_on: "300"
-            started_on: "300"

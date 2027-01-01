@@ -1,7 +1,7 @@
 assertions:
     assertion-jon-umber-greatjon-gender:
         subject:
-            person: person-jon-umber-greatjon
+            person: person-greatjon-umber
         property: sex
         value: male
         confidence: high

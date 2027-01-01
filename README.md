@@ -17,11 +17,11 @@ The ASOIAF universe is an ideal stress-test for a genealogical data format:
 
 | Entity | Count | Description |
 |--------|------:|-------------|
-| [Persons](https://genealogix.io/specification/4-entity-types/person) | 793 | Characters across 73+ houses and surnames |
-| [Events](https://genealogix.io/specification/4-entity-types/event) | 986 | Births, deaths, battles, executions, coronations, rebellions, and more |
-| [Relationships](https://genealogix.io/specification/4-entity-types/relationship) | 827 | Parent-child, marriage, betrothal, ward, sworn sword, and political bonds |
-| [Assertions](https://genealogix.io/specification/4-entity-types/assertion) | 1,932 | Source-backed conclusions with full evidence chains |
-| [Citations](https://genealogix.io/specification/4-entity-types/citation) | 269 | Specific chapter, episode, and appendix references |
+| [Persons](https://genealogix.io/specification/4-entity-types/person) | 792 | Characters across 73+ houses and surnames |
+| [Events](https://genealogix.io/specification/4-entity-types/event) | 963 | Births, deaths, battles, executions, coronations, rebellions, and more |
+| [Relationships](https://genealogix.io/specification/4-entity-types/relationship) | 834 | Parent-child, marriage, betrothal, ward, sworn sword, and political bonds |
+| [Assertions](https://genealogix.io/specification/4-entity-types/assertion) | 1,955 | Source-backed conclusions with full evidence chains |
+| [Citations](https://genealogix.io/specification/4-entity-types/citation) | 265 | Specific chapter, episode, and appendix references |
 | [Places](https://genealogix.io/specification/4-entity-types/place) | 107 | Castles, cities, kingdoms, regions, landmarks, rivers |
 | [Sources](https://genealogix.io/specification/4-entity-types/source) | 11 | Novels, companion books, HBO series, author statements |
 | [Repositories](https://genealogix.io/specification/4-entity-types/repository) | 4 | ASOIAF novels, HBO series, wiki references, legacy imports |
@@ -29,7 +29,7 @@ The ASOIAF universe is an ideal stress-test for a genealogical data format:
 
 ### Houses represented
 
-Frey (91), Targaryen (70), Lannister (23), Tyrell (19), Waynwood (18), Stark (16), Hightower (15), Florent (15), Martell (14), Baratheon (12), Rivers (12), Greyjoy (11), Arryn (11), and 60+ more.
+Frey (91), Targaryen (69), Lannister (23), Tyrell (19), Waynwood (18), Stark (16), Hightower (15), Florent (15), Martell (15), Baratheon (12), Rivers (12), Greyjoy (11), Arryn (11), and 60+ more.
 
 ## How GLX features are used
 
@@ -144,11 +144,11 @@ place-westeros (continent)
 ## Archive structure
 
 ```
-├── persons/          # One .glx file per character (793 files)
-├── events/           # Births, deaths, battles, coronations (986 files)
-├── relationships/    # Genealogical and political bonds (827 files)
-├── assertions/       # Source-backed conclusions, evidence chains (1,932 files)
-├── citations/        # Chapter/episode/appendix references (269 files)
+├── persons/          # One .glx file per character (792 files)
+├── events/           # Births, deaths, battles, coronations (963 files)
+├── relationships/    # Genealogical and political bonds (834 files)
+├── assertions/       # Source-backed conclusions, evidence chains (1,955 files)
+├── citations/        # Chapter/episode/appendix references (265 files)
 ├── sources/          # Source records for novels, show, wikis (11 files)
 ├── repositories/     # Source repositories (4 files)
 ├── places/           # Hierarchical geography (107 files)

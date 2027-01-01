@@ -1,9 +1,10 @@
 assertions:
     assertion-robert-baratheon-bastard-gendry:
         subject:
+            relationship: rel-pc-robert-baratheon-i-gendry-waters
+        participant:
             person: person-robert-baratheon-i
-        property: description
-        value: Gendry (armorer's apprentice)
+            role: parent
         confidence: high
         status: accepted
         citations:

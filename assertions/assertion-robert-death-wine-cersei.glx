@@ -2,7 +2,7 @@ assertions:
     assertion-robert-death-wine-cersei:
         subject:
             event: event-death-robert-baratheon
-        property: cause_of_death
+        property: description
         value: Lancel Lannister kept Robert supplied with strong wine at Cersei's orders
         confidence: high
         status: proven

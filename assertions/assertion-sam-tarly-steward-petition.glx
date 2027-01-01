@@ -2,8 +2,8 @@ assertions:
     assertion-sam-tarly-steward-petition:
         subject:
             person: person-samwell-tarly
-        property: night_watch_assignment
-        value: Steward
+        property: description
+        value: Assigned to the stewards of the Night's Watch
         confidence: high
         status: accepted
         citations:

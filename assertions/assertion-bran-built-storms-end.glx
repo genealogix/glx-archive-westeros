@@ -2,7 +2,7 @@ assertions:
     assertion-bran-built-storms-end:
         subject:
             person: person-bran-the-builder
-        property: role
+        property: description
         value: Designer of the final Storm's End
         confidence: low
         status: speculative

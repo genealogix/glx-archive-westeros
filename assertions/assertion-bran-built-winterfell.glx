@@ -2,7 +2,7 @@ assertions:
     assertion-bran-built-winterfell:
         subject:
             person: person-bran-the-builder
-        property: role
+        property: description
         value: Builder of Winterfell
         confidence: low
         status: speculative

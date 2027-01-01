@@ -1,0 +1,12 @@
+assertions:
+    assertion-cleos-frey-mother-genna:
+        subject:
+            relationship: rel-pc-genna-lannister-cleos-frey
+        participant:
+            person: person-genna-lannister
+            role: parent
+        confidence: high
+        status: proven
+        citations:
+            - citation-asos-jaime-i
+        notes: 'Jaime identifies him: ''Cleos was his Aunt Genna''s son by that dullard Emmon Frey, who had lived in terror of Lord Tywin Lannister since the day he wed his sister.'' Cleos had been at Riverrun carrying Catelyn''s terms to Tyrion. ''Lady Stark had promised him release if he delivered her message to Tyrion.'''

@@ -1,0 +1,9 @@
+relationships:
+    rel-sibling-estermont-eldon-cassana:
+        type: sibling
+        participants:
+            - person: person-eldon-estermont
+              role: sibling
+            - person: person-cassana-estermont
+              role: sibling
+        notes: The GEDCOM import recorded Eldon as the father. The ACOK appendix lists both Ser Eldon and Ser Lomas as uncles of Cassana's sons, which makes them her brothers.

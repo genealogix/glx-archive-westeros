@@ -2,7 +2,7 @@ assertions:
     assertion-kingsguard-founded-by-visenya:
         subject:
             person: person-visenya-targaryen
-        property: role
+        property: description
         value: Conceived and created the Kingsguard
         confidence: high
         status: proven

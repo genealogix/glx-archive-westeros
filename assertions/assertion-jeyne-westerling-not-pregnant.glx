@@ -2,7 +2,7 @@ assertions:
     assertion-jeyne-westerling-not-pregnant:
         subject:
             person: person-jeyne-westerling
-        property: status
+        property: description
         value: Not pregnant with Robb Stark's child at time of Riverrun's fall
         confidence: high
         status: proven

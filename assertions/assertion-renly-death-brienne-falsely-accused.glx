@@ -3,7 +3,7 @@ assertions:
         subject:
             person: person-brienne-tarth
         property: description
-        value: Murder of Renly Baratheon
+        value: Falsely accused of the murder of Renly Baratheon
         confidence: high
         status: proven
         citations:

@@ -1,0 +1,9 @@
+relationships:
+    rel-marriage-tyrion-tysha:
+        type: marriage
+        participants:
+            - person: person-tyrion-lannister
+              role: spouse
+            - person: person-tysha
+              role: spouse
+        notes: Annulled by Lord Tywin Lannister.

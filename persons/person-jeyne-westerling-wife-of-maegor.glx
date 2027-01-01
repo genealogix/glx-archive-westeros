@@ -1,0 +1,11 @@
+persons:
+    person-jeyne-westerling-wife-of-maegor:
+        properties:
+            house: Westerling
+            name:
+                fields:
+                    given: Jeyne
+                    surname: Westerling
+                value: Jeyne Westerling
+            sex: female
+        notes: A wife of Maegor I (d. 48 AC). The GEDCOM import used one record for her and for Robb Stark's wife of the same name (person-jeyne-westerling), who lived some 250 years later.

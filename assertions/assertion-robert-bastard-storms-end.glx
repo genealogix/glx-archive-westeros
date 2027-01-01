@@ -1,9 +1,10 @@
 assertions:
     assertion-robert-bastard-storms-end:
         subject:
+            relationship: rel-pc-robert-baratheon-i-edric-storm
+        participant:
             person: person-robert-baratheon-i
-        property: description
-        value: Acknowledged bastard son at Storm's End (Edric Storm)
+            role: parent
         confidence: high
         status: accepted
         citations:

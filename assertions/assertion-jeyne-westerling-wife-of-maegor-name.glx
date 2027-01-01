@@ -1,0 +1,11 @@
+assertions:
+    assertion-jeyne-westerling-wife-of-maegor-name:
+        subject:
+            person: person-jeyne-westerling-wife-of-maegor
+        property: name
+        value: Jeyne Westerling
+        confidence: medium
+        status: accepted
+        citations:
+            - citation-myheritage-gedcom
+        notes: Imported from GEDCOM as a spouse of Maegor I. Verify against TWOIAF or Fire & Blood.

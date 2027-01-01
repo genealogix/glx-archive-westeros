@@ -1,9 +1,10 @@
 assertions:
     assertion-theon-ward-ten-years:
         subject:
+            relationship: rel-ward-theon-greyjoy-ned-stark
+        participant:
             person: person-theon-greyjoy
-        property: description
-        value: Spent approximately ten years as ward/hostage at Winterfell under Lord Eddard Stark, taken after the Greyjoy Rebellion when he was ten years old
+            role: ward
         confidence: high
         status: proven
         citations:

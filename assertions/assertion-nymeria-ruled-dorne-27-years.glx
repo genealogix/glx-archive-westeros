@@ -2,7 +2,7 @@ assertions:
     assertion-nymeria-ruled-dorne-27-years:
         subject:
             person: person-nymeria
-        property: role
+        property: description
         value: Unquestioned ruler of Dorne for nearly twenty-seven years
         confidence: high
         status: proven

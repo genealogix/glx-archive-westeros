@@ -2,7 +2,7 @@ assertions:
     assertion-jaime-hand-cut-off:
         subject:
             person: person-jaime-lannister
-        property: cause_of_injury
+        property: description
         value: Right hand severed by Zollo the Fat Dothraki on Vargo Hoat's order
         confidence: high
         status: proven

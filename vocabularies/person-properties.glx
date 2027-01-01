@@ -177,3 +177,19 @@ person_properties:
     value_type: string
     temporal: true
     multi_value: true
+  description:
+    label: "Description"
+    description: "Narrative finding about a person drawn from a cited passage. Several can be true at once."
+    value_type: string
+    temporal: true
+    multi_value: true
+  physical_description:
+    label: "Physical description"
+    description: "Appearance as described in a source."
+    value_type: string
+    temporal: true
+    multi_value: true
+  identity:
+    label: "Identity"
+    description: "Another person record this character is claimed to be. Use the assertion status to show whether the claim holds."
+    reference_type: persons

@@ -1,0 +1,12 @@
+assertions:
+    assertion-myrcella-father-official:
+        subject:
+            relationship: rel-pc-robert-baratheon-i-myrcella-baratheon
+        participant:
+            person: person-robert-baratheon-i
+            role: parent
+        confidence: low
+        status: disproven
+        citations:
+            - citation-agot-appendix
+        notes: Officially recorded as Robert Baratheon's child. Disproven by Ned Stark's investigation and Cersei's own confession.

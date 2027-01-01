@@ -1,7 +1,7 @@
 assertions:
     assertion-wight-attack-fist-scale:
         subject:
-            event: event-wight-attack-fist-first-men
+            event: event-battle-fist-first-men
         property: description
         value: Three hundred Night's Watch brothers at the Fist
         confidence: high

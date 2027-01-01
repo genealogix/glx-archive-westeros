@@ -7,7 +7,7 @@ events:
         participants:
             - person: person-khal-drogo
               role: subject
-            - person: person-daenerys-targaryen-304
+            - person: person-daenerys-targaryen-206
               role: witness
             - person: person-jorah-mormont
               role: witness

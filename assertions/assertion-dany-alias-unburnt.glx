@@ -1,7 +1,7 @@
 assertions:
     assertion-dany-alias-unburnt:
         subject:
-            person: person-daenerys-targaryen-304
+            person: person-daenerys-targaryen-206
         property: alias
         value: The Unburnt
         confidence: high

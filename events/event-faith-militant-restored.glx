@@ -1,7 +1,7 @@
 events:
     event-faith-militant-restored:
         title: Restoration of the Faith Militant
-        type: coronation
+        type: event
         date: "300"
         participants:
             - person: person-high-sparrow

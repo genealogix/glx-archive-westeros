@@ -2,7 +2,7 @@ assertions:
     assertion-qhorin-chooses-jon:
         subject:
             person: person-jon-snow
-        property: night_watch_assignment
+        property: description
         value: Selected by Qhorin Halfhand to range into the Frostfangs
         confidence: high
         status: proven

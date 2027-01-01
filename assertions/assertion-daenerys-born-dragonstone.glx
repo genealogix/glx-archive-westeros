@@ -3,7 +3,7 @@ assertions:
         subject:
             event: event-birth-daenerys-targaryen-206
         property: place
-        value: Dragonstone
+        value: place-dragonstone
         confidence: high
         status: proven
         citations:

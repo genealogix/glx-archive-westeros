@@ -1,0 +1,12 @@
+assertions:
+    assertion-nymeria-married-mors:
+        subject:
+            relationship: rel-marriage-mors-martell-and-nymeria
+        participant:
+            person: person-mors-martell-husband-of-nymeria
+            role: spouse
+        confidence: high
+        status: accepted
+        citations:
+            - citation-agot-appendix
+        notes: 'Verified against AGOT Appendix, House Martell introductory text. Source text: Nymeria, the warrior queen of the Rhoyne, brought her ten thousand ships to land in Dorne, the southernmost of the Seven Kingdoms, and took Lord Mors Martell to husband.'

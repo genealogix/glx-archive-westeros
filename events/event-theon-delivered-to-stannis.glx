@@ -1,7 +1,7 @@
 events:
     event-theon-delivered-to-stannis:
         title: Theon's Arrival at Stannis's Camp
-        type: battle
+        type: captivity
         date: "300"
         participants:
             - person: person-theon-greyjoy

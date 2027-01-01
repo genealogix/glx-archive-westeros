@@ -1,7 +1,7 @@
 assertions:
     assertion-jon-umber-greatjon-name:
         subject:
-            person: person-jon-umber-greatjon
+            person: person-greatjon-umber
         property: name
         value: Jon Umber
         confidence: high

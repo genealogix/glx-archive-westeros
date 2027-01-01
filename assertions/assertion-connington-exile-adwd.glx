@@ -2,7 +2,7 @@ assertions:
     assertion-connington-exile-adwd:
         subject:
             person: person-jon-connington
-        property: status
+        property: description
         value: exiled
         confidence: high
         status: proven

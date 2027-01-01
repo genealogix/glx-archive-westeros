@@ -5,7 +5,8 @@ persons:
                 - MH:I364
             name:
                 fields:
-                    given: Daemon
+                    given: Daemion
                     surname: Targaryen
-                value: Daemon Targaryen
+                value: Daemion Targaryen
             sex: male
+        notes: Lord of Dragonstone before the Conquest, son of Aerys and father of Aerion. Not to be confused with Prince Daemon (person-daemon-targaryen-rogue-prince), brother of Viserys I.

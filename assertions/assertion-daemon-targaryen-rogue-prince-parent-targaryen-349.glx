@@ -1,0 +1,12 @@
+assertions:
+    assertion-daemon-targaryen-rogue-prince-parent-targaryen-349:
+        subject:
+            relationship: rel-pc-targaryen-349-daemon-targaryen-rogue-prince
+        participant:
+            person: person-targaryen-349
+            role: parent
+        confidence: medium
+        status: accepted
+        citations:
+            - citation-twoiaf-targaryen
+        notes: TWOIAF, children of Jaehaerys I section, describes Princess Alyssa as 'wife to her brother Baelon the Brave; two of her sons would come to wear crowns'. The sons are Viserys I and his brother Prince Daemon; this link records Prince Daemon.

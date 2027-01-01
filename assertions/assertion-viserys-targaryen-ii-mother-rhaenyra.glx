@@ -1,0 +1,12 @@
+assertions:
+    assertion-viserys-targaryen-ii-mother-rhaenyra:
+        subject:
+            relationship: rel-pc-rhaenyra-viserys-targaryen-ii
+        participant:
+            person: person-rhaenyra
+            role: parent
+        confidence: high
+        status: accepted
+        citations:
+            - citation-agot-appendix
+        notes: AGOT Appendix lists '131-157 Aegon III the Dragonbane, Rhaenyra's son'. and '171-172 Viserys II younger brother of Aegon III'.

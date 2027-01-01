@@ -2,7 +2,7 @@ assertions:
     assertion-aenar-targaryen-doom-exodus:
         subject:
             person: person-aenar-targaryen
-        property: role
+        property: description
         value: Fled Valyria twelve years before the Doom on his daughter's prophetic advice
         confidence: high
         status: proven

@@ -1,7 +1,7 @@
 events:
     event-jaime-pushes-bran:
         title: Jaime Pushes Bran from the Tower
-        type: death
+        type: event
         place: place-winterfell
         date: "298"
         participants:

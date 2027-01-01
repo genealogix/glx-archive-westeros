@@ -2,8 +2,8 @@ assertions:
     assertion-theon-delivered-stannis:
         subject:
             person: person-theon-greyjoy
-        property: location
-        value: Stannis Baratheon's camp at the crofter's village
+        property: description
+        value: Delivered to Stannis Baratheon's camp at the crofter's village
         confidence: high
         status: proven
         citations:

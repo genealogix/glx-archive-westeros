@@ -6,6 +6,6 @@ persons:
             name:
                 fields:
                     given: Argella
-                    surname: Durrendon
-                value: Argella Durrendon
+                    surname: Durrandon
+                value: Argella Durrandon
             sex: female

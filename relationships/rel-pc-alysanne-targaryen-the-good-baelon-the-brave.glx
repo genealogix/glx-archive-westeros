@@ -1,0 +1,8 @@
+relationships:
+    rel-pc-alysanne-targaryen-the-good-baelon-the-brave:
+        type: parent_child
+        participants:
+            - person: person-alysanne-targaryen-the-good
+              role: parent
+            - person: person-baelon-the-brave
+              role: child

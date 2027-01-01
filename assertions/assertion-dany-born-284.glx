@@ -1,7 +1,7 @@
 assertions:
     assertion-dany-born-284:
         subject:
-            event: event-birth-daenerys-targaryen-304
+            event: event-birth-daenerys-targaryen-206
         property: date
         value: "284"
         confidence: high

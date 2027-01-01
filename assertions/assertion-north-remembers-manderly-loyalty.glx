@@ -2,8 +2,8 @@ assertions:
     assertion-north-remembers-manderly-loyalty:
         subject:
             person: person-wyman-manderly
-        property: allegiance
-        value: House Stark
+        property: description
+        value: Secretly loyal to House Stark
         confidence: high
         status: proven
         citations:

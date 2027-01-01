@@ -1,7 +1,7 @@
 events:
     event-brienne-hanged-by-stoneheart:
         title: Brienne Hanged by Lady Stoneheart
-        type: trial
+        type: event
         date: "300"
         participants:
             - person: person-lady-stoneheart

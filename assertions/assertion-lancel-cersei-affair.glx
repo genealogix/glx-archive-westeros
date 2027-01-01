@@ -1,9 +1,10 @@
 assertions:
     assertion-lancel-cersei-affair:
         subject:
-            person: person-cersei-lannister
-        property: description
-        value: person-lancel-lannister
+            relationship: rel-secret-lover-lancel-cersei
+        participant:
+            person: person-lancel-lannister
+            role: lover
         confidence: high
         status: proven
         citations:

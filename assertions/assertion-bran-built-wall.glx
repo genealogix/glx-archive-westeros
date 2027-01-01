@@ -2,7 +2,7 @@ assertions:
     assertion-bran-built-wall:
         subject:
             person: person-bran-the-builder
-        property: role
+        property: description
         value: Builder of the Wall
         confidence: low
         status: speculative

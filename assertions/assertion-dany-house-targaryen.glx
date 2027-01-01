@@ -1,7 +1,7 @@
 assertions:
     assertion-dany-house-targaryen:
         subject:
-            person: person-daenerys-targaryen-304
+            person: person-daenerys-targaryen-206
         property: house
         value: Targaryen
         confidence: high

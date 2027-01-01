@@ -1,7 +1,7 @@
 events:
     event-tyrion-kills-tywin:
         title: The Murder of Tywin Lannister
-        type: death
+        type: assassination
         place: place-the-red-keep
         date: "300"
         participants:

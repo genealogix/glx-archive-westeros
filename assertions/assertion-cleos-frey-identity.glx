@@ -1,9 +1,10 @@
 assertions:
     assertion-cleos-frey-identity:
         subject:
-            person: person-cleos-frey
-        property: description
-        value: Ser Cleos Frey is the son of Emmon Frey and Genna Lannister (Tywin's sister); served as escort for Jaime's escape
+            relationship: rel-pc-emmon-frey-cleos-frey
+        participant:
+            person: person-emmon-frey
+            role: parent
         confidence: high
         status: proven
         citations:

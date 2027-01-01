@@ -1,7 +1,7 @@
 events:
     event-theon-returns-to-pyke:
         title: Theon Returns to Pyke
-        type: exile
+        type: arrival
         place: place-pyke
         date: "299"
         participants:

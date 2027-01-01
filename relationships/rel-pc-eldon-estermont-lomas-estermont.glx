@@ -1,8 +1,0 @@
-relationships:
-    rel-pc-eldon-estermont-lomas-estermont:
-        type: parent_child
-        participants:
-            - person: person-eldon-estermont
-              role: parent
-            - person: person-lomas-estermont
-              role: child

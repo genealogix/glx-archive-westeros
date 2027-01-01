@@ -1,7 +1,7 @@
 assertions:
     assertion-dany-born-dragonstone:
         subject:
-            event: event-birth-daenerys-targaryen-304
+            event: event-birth-daenerys-targaryen-206
         property: place
         value: place-dragonstone
         confidence: high

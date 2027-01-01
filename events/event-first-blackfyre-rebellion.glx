@@ -10,6 +10,13 @@ events:
               role: opponent
             - person: person-brynden-targaryen-bloodraven
               role: participant
+            - person: person-daemon-blackfyre
+              role: principal
+            - person: person-aegor-rivers-bittersteel
+              role: combatant
+            - person: person-baelor-targaryen-breakspear
+              role: combatant
         properties:
             also_known_as: The First Blackfyre Rebellion
             description: The First Blackfyre Rebellion (196 AC). Daemon Blackfyre — legitimized bastard son of Aegon IV and Daena the Defiant (his cousin), bearing the Valyrian steel sword Blackfyre — raised rebellion against his half-brother Daeron II. Many lords who chafed under Daeron's Dornish-friendly policies supported him. The rebellion ended at the Battle of the Redgrass Field, where Daemon Blackfyre and his eldest two sons were killed by an arrow loosed by Brynden Rivers (Bloodraven). The Blackfyre line continued through Daemon's other sons and descendants, launching four further rebellions over the following century.
+        notes: Daemon wielded the Valyrian steel sword Blackfyre. Bloodraven's archers killed Daemon and his sons Aegon and Aemon. Bittersteel founded the Golden Company in exile.

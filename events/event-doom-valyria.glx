@@ -1,9 +1,9 @@
 events:
     event-doom-valyria:
         title: The Doom
-        type: event
+        type: cataclysm
         place: place-valyria
-        date: "ABT 114 BEF 1"
+        date: ABT 114 BEF 1
         participants:
             - person: person-daenys-targaryen
               role: witness

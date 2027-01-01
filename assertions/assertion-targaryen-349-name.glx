@@ -9,4 +9,4 @@ assertions:
         citations:
             - citation-twoiaf-targaryen
             - citation-myheritage-gedcom
-        notes: Imported from GEDCOM as unnamed Targaryen (gender unknown). Child of Jaehaerys I and Alysanne, parent of Viserys II per relationship data. Likely Princess Alyssa Targaryen, who was 'wife to her brother Baelon the Brave; two of her sons would come to wear crowns' (Viserys I and Daemon). Cannot confirm without given name.
+        notes: Imported from GEDCOM as unnamed Targaryen (gender unknown). Child of Jaehaerys I and Alysanne, recorded by the import as parent of Viserys II, which the evidence contradicts. Likely Princess Alyssa Targaryen, who was 'wife to her brother Baelon the Brave; two of her sons would come to wear crowns' (Viserys I and Daemon). Cannot confirm without given name.

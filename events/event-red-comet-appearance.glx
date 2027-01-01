@@ -1,7 +1,7 @@
 events:
     event-red-comet-appearance:
         title: The Red Messenger
-        type: birth
+        type: event
         date: "299"
         participants:
             - person: person-cressen

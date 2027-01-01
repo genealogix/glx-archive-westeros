@@ -2,7 +2,7 @@ assertions:
     assertion-mandon-moore-attacked-tyrion:
         subject:
             person: person-mandon-moore
-        property: status
+        property: description
         value: Attacked Tyrion Lannister on the bridge of boats; killed by Podrick Payne
         confidence: high
         status: proven

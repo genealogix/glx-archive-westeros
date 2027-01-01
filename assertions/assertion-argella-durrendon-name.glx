@@ -3,10 +3,10 @@ assertions:
         subject:
             person: person-argella-durrendon
         property: name
-        value: Argella Durrendon
+        value: Argella Durrandon
         confidence: medium
         status: accepted
         citations:
             - citation-agot-appendix
             - citation-myheritage-gedcom
-        notes: Imported from GEDCOM. Verify against novel appendix.
+        notes: Imported from GEDCOM. Verify against novel appendix. The import spelled the surname 'Durrendon'.

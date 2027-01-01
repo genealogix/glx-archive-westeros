@@ -1,9 +1,10 @@
 assertions:
     assertion-tyrion-married-tysha:
         subject:
-            person: person-tyrion-lannister
-        property: description
-        value: person-tysha
+            relationship: rel-marriage-tyrion-tysha
+        participant:
+            person: person-tysha
+            role: spouse
         confidence: high
         status: proven
         citations:

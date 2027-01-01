@@ -1,0 +1,13 @@
+persons:
+    person-daemon-targaryen-rogue-prince:
+        properties:
+            house: Targaryen
+            name:
+                fields:
+                    given: Daemon
+                    surname: Targaryen
+                value: Daemon Targaryen
+            sex: male
+            title:
+                - value: Prince
+        notes: Prince Daemon, younger brother of Viserys I and husband of Rhaenyra Targaryen. Fought for the blacks in the Dance of the Dragons. Father of Aegon III and Viserys II.

@@ -1,7 +1,7 @@
 events:
     event-jon-meets-mance-rayder:
         title: Jon Snow Meets Mance Rayder
-        type: trial
+        type: event
         date: "299"
         participants:
             - person: person-jon-snow

@@ -6,3 +6,4 @@ relationships:
               role: spouse
             - person: person-elaena-targaryen
               role: spouse
+        start_event: event-marriage-alyn-velaryon-and-elaena-targaryen

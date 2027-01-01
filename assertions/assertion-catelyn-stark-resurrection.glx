@@ -2,7 +2,7 @@ assertions:
     assertion-catelyn-stark-resurrection:
         subject:
             person: person-catelyn-tully
-        property: status
+        property: description
         value: Reanimated as Lady Stoneheart by Beric Dondarrion's kiss of life
         confidence: high
         status: proven

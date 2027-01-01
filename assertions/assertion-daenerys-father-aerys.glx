@@ -1,0 +1,12 @@
+assertions:
+    assertion-daenerys-father-aerys:
+        subject:
+            relationship: rel-pc-aerys-targaryen-ii-daenerys-targaryen-206
+        participant:
+            person: person-aerys-targaryen-ii
+            role: parent
+        confidence: high
+        status: proven
+        citations:
+            - citation-agot-appendix
+        notes: AGOT Appendix lists 'PRINCESS DAENERYS, called Daenerys Stormborn, a maid of thirteen years' under House Targaryen as the youngest child of King Aerys II.

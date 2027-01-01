@@ -1,7 +1,7 @@
 events:
     event-jeyne-poole-escape-winterfell:
         title: Escape of Jeyne Poole from Winterfell
-        type: exile
+        type: departure
         place: place-winterfell
         date: "300"
         participants:

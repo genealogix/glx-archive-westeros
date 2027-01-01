@@ -8,7 +8,7 @@ events:
               role: commander
             - person: person-khal-ogo
               role: enemy_commander
-            - person: person-daenerys-targaryen-304
+            - person: person-daenerys-targaryen-206
               role: witness
             - person: person-jorah-mormont
               role: participant

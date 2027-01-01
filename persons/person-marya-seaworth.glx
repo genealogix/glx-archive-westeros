@@ -1,0 +1,10 @@
+persons:
+    person-marya-seaworth:
+        properties:
+            name:
+                fields:
+                    given: Marya
+                    surname: Seaworth
+                value: Marya Seaworth
+            sex: female
+        notes: A carpenter's daughter, wife of Davos Seaworth. Mistress of a small keep on Cape Wrath.

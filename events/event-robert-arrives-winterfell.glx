@@ -1,7 +1,7 @@
 events:
     event-robert-arrives-winterfell:
         title: Robert Arrives at Winterfell
-        type: coronation
+        type: arrival
         place: place-winterfell
         date: "298"
         participants:

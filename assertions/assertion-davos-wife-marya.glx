@@ -1,9 +1,10 @@
 assertions:
     assertion-davos-wife-marya:
         subject:
-            person: person-davos-seaworth
-        property: description
-        value: Wife is Marya, a carpenter's daughter; mistress of a small keep on Cape Wrath
+            relationship: rel-marriage-davos-marya
+        participant:
+            person: person-marya-seaworth
+            role: spouse
         confidence: high
         status: proven
         citations:

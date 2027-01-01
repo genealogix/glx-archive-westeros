@@ -1,0 +1,9 @@
+relationships:
+    rel-partner-oberyn-martell-the-red-viper-and-ellaria-sand:
+        type: partner
+        participants:
+            - person: person-oberyn-martell-the-red-viper
+              role: spouse
+            - person: person-ellaria-sand
+              role: spouse
+        notes: The GEDCOM import recorded this couple as married. Ellaria was Oberyn's paramour, not his wife (ASOS and AFFC appendices).
