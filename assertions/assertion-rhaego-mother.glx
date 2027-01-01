@@ -1,9 +1,10 @@
 assertions:
     assertion-rhaego-mother:
         subject:
-            person: person-rhaego
-        property: parent
-        value: person-daenerys-targaryen-304
+            relationship: rel-pc-daenerys-targaryen-206-rhaego
+        participant:
+            person: person-daenerys-targaryen-206
+            role: parent
         confidence: high
         status: proven
         citations:

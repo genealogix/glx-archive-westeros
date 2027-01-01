@@ -1,9 +1,10 @@
 assertions:
     assertion-jeyne-poole-identity:
         subject:
-            person: person-jeyne-poole
-        property: parent
-        value: person-vayon-poole
+            relationship: rel-pc-vayon-poole-jeyne-poole
+        participant:
+            person: person-vayon-poole
+            role: parent
         confidence: high
         status: proven
         citations:

@@ -1,9 +1,10 @@
 assertions:
     assertion-ramsay-bolton-mother-identity:
         subject:
-            person: person-ramsay-bolton
-        property: parent
-        value: Unknown — miller's wife near the Weeping Water
+            relationship: rel-pc-ramsay-bolton-mother-ramsay-bolton
+        participant:
+            person: person-ramsay-bolton-mother
+            role: parent
         confidence: high
         status: proven
         citations:

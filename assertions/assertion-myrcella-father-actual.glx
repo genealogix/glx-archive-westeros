@@ -1,9 +1,10 @@
 assertions:
     assertion-myrcella-father-actual:
         subject:
-            person: person-myrcella-baratheon
-        property: parent
-        value: person-jaime-lannister
+            relationship: rel-pc-jaime-lannister-myrcella-baratheon
+        participant:
+            person: person-jaime-lannister
+            role: parent
         confidence: high
         status: proven
         citations:

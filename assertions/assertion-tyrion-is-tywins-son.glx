@@ -1,9 +1,10 @@
 assertions:
     assertion-tyrion-is-tywins-son:
         subject:
-            person: person-tyrion-lannister
-        property: parent
-        value: person-tywin-lannister
+            relationship: rel-pc-tywin-lannister-tyrion-lannister
+        participant:
+            person: person-tywin-lannister
+            role: parent
         confidence: high
         status: accepted
         citations:

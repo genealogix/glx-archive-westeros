@@ -1,9 +1,10 @@
 assertions:
     assertion-tyrion-is-aerys-son:
         subject:
-            person: person-tyrion-lannister
-        property: parent
-        value: person-aerys-targaryen-ii
+            relationship: rel-pc-tywin-lannister-tyrion-lannister
+        participant:
+            person: person-aerys-targaryen-ii
+            role: parent
         confidence: low
         status: speculative
         citations:

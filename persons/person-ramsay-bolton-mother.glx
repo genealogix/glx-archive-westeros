@@ -1,0 +1,7 @@
+persons:
+    person-ramsay-bolton-mother:
+        properties:
+            name:
+                value: Miller's wife of the Weeping Water
+            sex: female
+        notes: Mother of Ramsay Bolton. Her own name is never given; Roose Bolton describes her only as the young wife of a miller on the Weeping Water (ADWD, Reek II).

@@ -1,9 +1,10 @@
 assertions:
     assertion-edric-storm-father:
         subject:
-            person: person-edric-storm
-        property: parent
-        value: person-robert-baratheon-i
+            relationship: rel-pc-robert-baratheon-i-edric-storm
+        participant:
+            person: person-robert-baratheon-i
+            role: parent
         confidence: high
         status: proven
         citations:

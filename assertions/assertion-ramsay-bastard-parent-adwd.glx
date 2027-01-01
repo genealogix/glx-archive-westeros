@@ -3,7 +3,7 @@ assertions:
         subject:
             relationship: rel-pc-roose-bolton-ramsay-bolton
         property: type
-        value: bastard_parent
+        value: parent_child
         confidence: high
         status: proven
         citations:

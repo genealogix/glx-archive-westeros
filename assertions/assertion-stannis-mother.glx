@@ -1,9 +1,10 @@
 assertions:
-    assertion-stannis-parents:
+    assertion-stannis-mother:
         subject:
-            person: person-stannis-baratheon
-        property: parent
-        value: Steffon Baratheon and Cassana Estermont
+            relationship: rel-pc-cassana-estermont-stannis-baratheon
+        participant:
+            person: person-cassana-estermont
+            role: parent
         confidence: high
         status: proven
         citations:

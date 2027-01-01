@@ -1,9 +1,10 @@
 assertions:
     assertion-daenerys-mother-died-birthing:
         subject:
-            person: person-daenerys-targaryen-206
-        property: parent
-        value: Mother died in childbirth (Rhaella Targaryen)
+            relationship: rel-pc-rhaella-targaryen-daenerys-targaryen-206
+        participant:
+            person: person-rhaella-targaryen
+            role: parent
         confidence: high
         status: proven
         citations:

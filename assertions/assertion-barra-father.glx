@@ -1,9 +1,10 @@
 assertions:
     assertion-barra-father:
         subject:
-            person: person-barra-waters
-        property: parent
-        value: person-robert-baratheon-i
+            relationship: rel-pc-robert-baratheon-i-barra-waters
+        participant:
+            person: person-robert-baratheon-i
+            role: parent
         confidence: high
         status: accepted
         citations:

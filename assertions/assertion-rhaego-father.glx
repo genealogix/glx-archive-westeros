@@ -1,9 +1,10 @@
 assertions:
     assertion-rhaego-father:
         subject:
-            person: person-rhaego
-        property: parent
-        value: person-khal-drogo
+            relationship: rel-pc-khal-drogo-rhaego
+        participant:
+            person: person-khal-drogo
+            role: parent
         confidence: high
         status: proven
         citations:

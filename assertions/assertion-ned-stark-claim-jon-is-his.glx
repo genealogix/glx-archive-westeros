@@ -1,9 +1,10 @@
 assertions:
     assertion-ned-stark-claim-jon-is-his:
         subject:
-            person: person-jon-snow
-        property: parent
-        value: person-eddard-stark
+            relationship: rel-pc-eddard-stark-jon-snow
+        participant:
+            person: person-eddard-stark
+            role: parent
         confidence: low
         status: disproven
         citations:

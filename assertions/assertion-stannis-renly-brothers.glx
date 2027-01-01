@@ -1,9 +1,10 @@
 assertions:
     assertion-stannis-renly-brothers:
         subject:
-            person: person-stannis-baratheon
-        property: sibling
-        value: person-renly-baratheon
+            relationship: rel-sibling-baratheon-stannis-renly
+        participant:
+            person: person-renly-baratheon
+            role: sibling
         confidence: high
         status: proven
         citations:

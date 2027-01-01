@@ -1,9 +1,10 @@
 assertions:
     assertion-margaery-tyrell-marriage-renly-acok:
         subject:
+            relationship: rel-marriage-renly-baratheon-and-margaery-tyrell
+        participant:
             person: person-margaery-tyrell
-        property: spouse
-        value: person-renly-baratheon
+            role: spouse
         confidence: high
         status: accepted
         citations:

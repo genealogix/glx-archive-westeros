@@ -1,0 +1,12 @@
+assertions:
+    assertion-stannis-father:
+        subject:
+            relationship: rel-pc-steffon-baratheon-stannis-baratheon
+        participant:
+            person: person-steffon-baratheon
+            role: parent
+        confidence: high
+        status: proven
+        citations:
+            - citation-acok-davos-i
+        notes: 'Source text (Davos I, Stannis''s proclamation): ''All men know me for the trueborn son of Steffon Baratheon, Lord of Storm''s End, by his lady wife Cassana of House Estermont.'' This is Stannis''s own formal statement confirming his parentage.'
