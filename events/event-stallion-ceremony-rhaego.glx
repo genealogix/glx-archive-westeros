@@ -1,11 +1,11 @@
 events:
     event-stallion-ceremony-rhaego:
         title: Dosh Khaleen Ceremony for Rhaego
-        type: birth
+        type: event
         place: place-vaes-dothrak
         date: "298"
         participants:
-            - person: person-daenerys-targaryen-304
+            - person: person-daenerys-targaryen-206
               role: subject
             - person: person-khal-drogo
               role: participant

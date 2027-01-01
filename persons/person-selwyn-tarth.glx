@@ -1,0 +1,13 @@
+persons:
+    person-selwyn-tarth:
+        properties:
+            house: Tarth
+            name:
+                fields:
+                    given: Selwyn
+                    surname: Tarth
+                value: Selwyn of Tarth
+            sex: male
+            title:
+                - value: Lord of Evenfall Hall
+        notes: Father of Brienne of Tarth.

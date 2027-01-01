@@ -1,7 +1,7 @@
 assertions:
     assertion-daenys-dreamer-gender:
         subject:
-            person: person-daenys-the-dreamer
+            person: person-daenys-targaryen
         property: sex
         value: female
         confidence: high

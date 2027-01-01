@@ -2,8 +2,8 @@ assertions:
     assertion-ice-sword-description:
         subject:
             person: person-eddard-stark
-        property: possession
-        value: Ice — Valyrian steel greatsword, heirloom of House Stark
+        property: description
+        value: Owns Ice — Valyrian steel greatsword, heirloom of House Stark
         confidence: high
         status: proven
         citations:

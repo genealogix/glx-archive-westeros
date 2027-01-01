@@ -1,0 +1,9 @@
+relationships:
+    rel-marriage-baelon-the-brave-and-targaryen-349:
+        type: marriage
+        participants:
+            - person: person-baelon-the-brave
+              role: spouse
+            - person: person-targaryen-349
+              role: spouse
+        notes: TWOIAF, children of Jaehaerys I section, describes Princess Alyssa as 'wife to her brother Baelon the Brave; two of her sons would come to wear crowns'. The identification of this unnamed GEDCOM record as Alyssa is probable, not certain.

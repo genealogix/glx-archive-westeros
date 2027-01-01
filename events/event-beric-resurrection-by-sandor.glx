@@ -1,7 +1,7 @@
 events:
     event-beric-resurrection-by-sandor:
         title: Sandor Clegane's Trial by Combat
-        type: death
+        type: trial_by_combat
         place: place-hollow-hill
         date: "299"
         participants:

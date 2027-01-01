@@ -1,7 +1,7 @@
 events:
     event-ned-stark-imprisoned:
         title: Imprisonment of Eddard Stark
-        type: trial
+        type: captivity
         place: place-the-red-keep
         date: "298"
         participants:

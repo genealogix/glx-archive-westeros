@@ -1,7 +1,7 @@
 events:
     event-tyrion-captured-by-jorah:
         title: Tyrion Captured by Jorah Mormont
-        type: exile
+        type: captivity
         place: place-volantis
         date: "300"
         participants:

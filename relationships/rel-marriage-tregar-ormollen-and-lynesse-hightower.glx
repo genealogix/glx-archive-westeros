@@ -6,3 +6,4 @@ relationships:
               role: spouse
             - person: person-lynesse-hightower
               role: spouse
+        start_event: event-marriage-tregar-ormollen-and-lynesse-hightower

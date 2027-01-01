@@ -4,8 +4,15 @@ persons:
             external_ids:
                 - MH:I294
             name:
-                fields:
+                - value: Aelinor Penrose
+                  fields:
+                    type: birth
+                    given: Aelinor
+                    surname: Penrose
+                - value: Aelinor Targaryen
+                  fields:
+                    type: married
                     given: Aelinor
                     surname: Targaryen
-                value: Aelinor Targaryen
             sex: female
+        notes: Born Aelinor Penrose, wife of King Aerys I. The GEDCOM import recorded her as his sister.

@@ -1,0 +1,12 @@
+assertions:
+    assertion-baelon-the-brave-parent-alysanne:
+        subject:
+            relationship: rel-pc-alysanne-targaryen-the-good-baelon-the-brave
+        participant:
+            person: person-alysanne-targaryen-the-good
+            role: parent
+        confidence: high
+        status: accepted
+        citations:
+            - citation-twoiaf-targaryen
+        notes: TWOIAF lists Prince Baelon, called Baelon the Brave, among the children of Jaehaerys I and Queen Alysanne.

@@ -1,7 +1,7 @@
 events:
     event-jaime-hand-cut-off:
         title: Jaime Loses His Hand
-        type: battle
+        type: event
         place: place-the-riverlands
         date: "299"
         participants:

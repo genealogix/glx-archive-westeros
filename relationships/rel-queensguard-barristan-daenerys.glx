@@ -4,7 +4,7 @@ relationships:
         participants:
             - person: person-barristan-selmy
               role: protector
-            - person: person-daenerys-targaryen-304
+            - person: person-daenerys-targaryen-206
               role: queen
         properties:
             context: Ser Barristan Selmy, Lord Commander of the Queensguard for Queen Daenerys (ADWD Appendix)

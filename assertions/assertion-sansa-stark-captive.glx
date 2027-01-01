@@ -2,7 +2,7 @@ assertions:
     assertion-sansa-stark-captive:
         subject:
             person: person-sansa-stark
-        property: status
+        property: description
         value: captive in King's Landing
         confidence: high
         status: accepted

@@ -1,7 +1,7 @@
 events:
     event-barristan-dismissed:
         title: Dismissal of Barristan Selmy
-        type: abdication
+        type: event
         place: place-throne-room-kings-landing
         date: "298"
         participants:

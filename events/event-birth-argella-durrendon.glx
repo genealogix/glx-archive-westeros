@@ -1,6 +1,6 @@
 events:
     event-birth-argella-durrendon:
-        title: Birth of Argella Durrendon
+        title: Birth of Argella Durrandon
         type: birth
         participants:
             - person: person-argella-durrendon

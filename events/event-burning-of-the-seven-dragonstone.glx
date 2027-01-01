@@ -1,7 +1,7 @@
 events:
     event-burning-of-the-seven-dragonstone:
         title: Burning of the Seven on Dragonstone
-        type: execution
+        type: event
         place: place-dragonstone
         date: "299"
         participants:

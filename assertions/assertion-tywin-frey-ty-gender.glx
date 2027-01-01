@@ -7,5 +7,6 @@ assertions:
         confidence: high
         status: accepted
         citations:
+            - citation-asos-appendix
             - citation-affc-appendix
-        notes: 'Verified against AFFC Appendix, House Frey section. Not present in ASOS appendix (born between ASOS and AFFC). Source text: Raymund''s twin sons, JAIME and TYWIN, newborn'
+        notes: 'Verified against ASOS and AFFC Appendix, House Frey section. Source text: Cleos''s son, TYWIN, a squire of eleven'

@@ -2,8 +2,8 @@ assertions:
     assertion-bran-names-wolf-summer:
         subject:
             person: person-brandon-stark-bran
-        property: direwolf
-        value: Summer
+        property: description
+        value: Named his direwolf Summer
         confidence: high
         status: accepted
         citations:

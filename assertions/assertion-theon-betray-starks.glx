@@ -3,7 +3,7 @@ assertions:
         subject:
             person: person-theon-greyjoy
         property: description
-        value: House Stark
+        value: Betrayed House Stark by seizing Winterfell
         confidence: high
         status: proven
         citations:

@@ -1,11 +1,11 @@
 events:
     event-daenerys-rules-meereen:
         title: Daenerys Rules Meereen
-        type: coronation
+        type: event
         place: place-meereen
         date: "300"
         participants:
-            - person: person-daenerys-targaryen-304
+            - person: person-daenerys-targaryen-206
               role: subject
             - person: person-barristan-selmy
               role: principal

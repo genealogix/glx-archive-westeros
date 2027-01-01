@@ -2,7 +2,7 @@ assertions:
     assertion-azor-ahai-long-night:
         subject:
             person: person-azor-ahai
-        property: role
+        property: description
         value: Hero of the Long Night who wielded Lightbringer against the darkness
         confidence: low
         status: speculative

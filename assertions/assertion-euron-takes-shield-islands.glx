@@ -2,7 +2,7 @@ assertions:
     assertion-euron-takes-shield-islands:
         subject:
             person: person-euron-greyjoy
-        property: event
+        property: description
         value: Conquered the Shield Islands (Greyshield, Southshield, Greenshield, Oakenshield) with an ironborn fleet
         confidence: high
         status: proven

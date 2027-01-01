@@ -2,7 +2,7 @@ assertions:
     assertion-iron-bank-stannis-meeting:
         subject:
             person: person-stannis-baratheon
-        property: event
+        property: description
         value: Meeting with Tycho Nestoris of the Iron Bank of Braavos at the crofter's village
         confidence: high
         status: proven

@@ -2,7 +2,7 @@ assertions:
     assertion-theon-captive-dreadfort-adwd:
         subject:
             person: person-theon-greyjoy
-        property: status
+        property: description
         value: captive
         confidence: high
         status: proven

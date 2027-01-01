@@ -3,7 +3,7 @@ assertions:
         subject:
             person: person-jory-cassel
         property: description
-        value: Winterfell, beside his grandfather
+        value: Buried at Winterfell, beside his grandfather
         confidence: high
         status: accepted
         citations:

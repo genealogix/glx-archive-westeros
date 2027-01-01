@@ -7,5 +7,5 @@ assertions:
         confidence: high
         status: accepted
         citations:
-            - citation-agot-appendix
-        notes: 'Verified against AGOT Appendix. Source text: PRINCESS DAENERYS, called Daenerys Stormborn, a maid of thirteen years.'
+            - citation-twoiaf-targaryen
+        notes: 'Verified against TWOIAF, The Targaryen Kings section. Source text: Daeron''s sister, Daenerys'

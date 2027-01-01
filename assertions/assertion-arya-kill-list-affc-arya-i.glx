@@ -2,8 +2,8 @@ assertions:
     assertion-arya-kill-list-affc-arya-i:
         subject:
             person: person-arya-stark
-        property: kill_list
-        value: Ser Gregor Clegane, Dunsen, Raff the Sweetling, Ser Ilyn Payne, Ser Meryn Trant, Queen Cersei
+        property: description
+        value: 'Kill list: Ser Gregor Clegane, Dunsen, Raff the Sweetling, Ser Ilyn Payne, Ser Meryn Trant, Queen Cersei'
         confidence: high
         status: proven
         citations:

@@ -1,12 +1,12 @@
 events:
     event-assassination-renly-baratheon:
         title: Murder of Renly Baratheon
-        type: death
+        type: assassination
         place: place-storms-end
         date: "299"
         participants:
             - person: person-renly-baratheon
-              role: subject
+              role: victim
             - person: person-stannis-baratheon
               role: instigator
             - person: person-melisandre

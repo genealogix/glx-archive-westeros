@@ -1,7 +1,7 @@
 assertions:
     assertion-daenerys-targaryen-304-titles-acok:
         subject:
-            person: person-daenerys-targaryen-304
+            person: person-daenerys-targaryen-206
         property: alias
         value: Daenerys Stormborn, the Unburnt, Mother of Dragons, Khaleesi of the Dothraki
         confidence: high

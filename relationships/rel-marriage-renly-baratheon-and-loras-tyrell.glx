@@ -1,8 +1,0 @@
-relationships:
-    rel-marriage-renly-baratheon-and-loras-tyrell:
-        type: marriage
-        participants:
-            - person: person-renly-baratheon
-              role: spouse
-            - person: person-loras-tyrell
-              role: spouse

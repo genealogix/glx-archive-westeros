@@ -5,7 +5,7 @@ events:
         place: place-meereen
         date: "300"
         participants:
-            - person: person-daenerys-targaryen-304
+            - person: person-daenerys-targaryen-206
               role: principal
         properties:
             also_known_as: The Battle of Slaver's Bay, The Siege of Meereen

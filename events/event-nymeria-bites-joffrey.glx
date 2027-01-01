@@ -1,7 +1,7 @@
 events:
     event-nymeria-bites-joffrey:
         title: The Trident Incident
-        type: battle
+        type: event
         place: place-the-riverlands
         date: "298"
         participants:

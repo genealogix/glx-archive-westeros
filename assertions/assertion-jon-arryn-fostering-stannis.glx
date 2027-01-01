@@ -2,7 +2,7 @@ assertions:
     assertion-jon-arryn-fostering-stannis:
         subject:
             person: person-jon-arryn
-        property: planned_action
+        property: description
         value: Jon Arryn intended to foster his son Robert Arryn with Stannis Baratheon on Dragonstone, not with Tywin Lannister at Casterly Rock
         confidence: medium
         status: speculative

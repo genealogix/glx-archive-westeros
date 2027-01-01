@@ -1,7 +1,7 @@
 assertions:
     assertion-daenerys-alias-stormborn-adwd:
         subject:
-            person: person-daenerys-targaryen-304
+            person: person-daenerys-targaryen-206
         property: alias
         value: Daenerys Stormborn
         confidence: high

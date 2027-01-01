@@ -4,8 +4,8 @@ assertions:
             person: person-daella-targaryen
         property: name
         value: Daella Targaryen
-        confidence: high
+        confidence: medium
         status: accepted
         citations:
-            - citation-twoiaf-targaryen
-        notes: 'Verified against TWOIAF, children of Jaehaerys I section. Daughter of Jaehaerys I and Queen Alysanne. Source text: PRINCESS DAELLA. Wed to Lord Rodrik Arryn in 80 AC, Daella died in childbed after delivering to him a daughter, Aemma.'
+            - citation-myheritage-gedcom
+        notes: Imported from GEDCOM as a daughter of Maekar I. The TWOIAF passage cited earlier describes a different Princess Daella, daughter of Jaehaerys I, so it is no longer used as evidence here.

@@ -1,7 +1,7 @@
 events:
     event-daenerys-inspects-unsullied-astapor:
         title: Daenerys Acquires the Unsullied
-        type: trial
+        type: event
         place: place-astapor
         date: "299"
         participants:
@@ -11,7 +11,7 @@ events:
               role: seller
             - person: person-missandei
               role: translator
-            - person: person-arstan-whitebeard
+            - person: person-barristan-selmy
               role: advisor
             - person: person-jorah-mormont
               role: advisor

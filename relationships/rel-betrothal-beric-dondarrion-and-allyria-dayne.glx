@@ -1,0 +1,9 @@
+relationships:
+    rel-betrothal-beric-dondarrion-and-allyria-dayne:
+        type: betrothal
+        participants:
+            - person: person-beric-dondarrion
+              role: betrothed
+            - person: person-allyria-dayne
+              role: betrothed
+        notes: The GEDCOM import recorded this couple as married. They were betrothed (ASOS) and never wed.

@@ -1,7 +1,7 @@
 assertions:
     assertion-dany-decides-stay-meereen:
         subject:
-            person: person-daenerys-targaryen-304
+            person: person-daenerys-targaryen-206
         property: description
         value: Chose to remain in Meereen as queen rather than immediately sailing for Westeros
         confidence: high

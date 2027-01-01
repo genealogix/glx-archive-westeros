@@ -3,7 +3,12 @@ events:
         title: Birth of Daenerys Targaryen
         type: birth
         place: place-dragonstone
-        date: "ABT 284"
+        date: "284"
         participants:
             - person: person-daenerys-targaryen-206
               role: principal
+            - person: person-aerys-targaryen-ii
+              role: parent
+            - person: person-rhaella-targaryen
+              role: parent
+        notes: Born on Dragonstone during a great storm that destroyed the Targaryen fleet, hence 'Stormborn.'

@@ -1,7 +1,7 @@
 events:
     event-cersei-arrest-by-faith:
         title: Arrest of Cersei Lannister
-        type: trial
+        type: captivity
         place: place-kings-landing
         date: "300"
         participants:

@@ -1,0 +1,8 @@
+relationships:
+    rel-pc-selwyn-tarth-brienne-tarth:
+        type: parent_child
+        participants:
+            - person: person-selwyn-tarth
+              role: parent
+            - person: person-brienne-tarth
+              role: child

@@ -2,7 +2,7 @@ assertions:
     assertion-imry-florent-commanded-stannis-fleet:
         subject:
             person: person-imry-florent
-        property: role
+        property: description
         value: Commander of Stannis Baratheon's fleet at the Battle of the Blackwater
         confidence: high
         status: proven

@@ -7,7 +7,7 @@ events:
         participants:
             - person: person-robb-stark
               role: commander
-            - person: person-jon-umber-greatjon
+            - person: person-greatjon-umber
               role: bannerman
             - person: person-roose-bolton
               role: bannerman

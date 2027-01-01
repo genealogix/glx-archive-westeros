@@ -1,7 +1,7 @@
 events:
     event-direwolf-pups-found:
         title: Discovery of the Direwolf Pups
-        type: birth
+        type: event
         date: "298"
         participants:
             - person: person-brandon-stark-bran

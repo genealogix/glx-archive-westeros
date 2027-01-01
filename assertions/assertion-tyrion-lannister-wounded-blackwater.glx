@@ -2,7 +2,7 @@ assertions:
     assertion-tyrion-lannister-wounded-blackwater:
         subject:
             person: person-tyrion-lannister
-        property: status
+        property: description
         value: wounded and scarred on the Blackwater
         confidence: high
         status: accepted

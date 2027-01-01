@@ -3,7 +3,7 @@ assertions:
         subject:
             person: person-brandon-stark-bran
         property: description
-        value: Jaime Lannister's face in the falling dream
+        value: Saw Jaime Lannister's face in the falling dream
         confidence: high
         status: accepted
         citations:

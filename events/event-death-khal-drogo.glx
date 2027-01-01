@@ -5,11 +5,11 @@ events:
         date: "298"
         participants:
             - person: person-khal-drogo
-              role: subject
+              role: principal
             - person: person-daenerys-targaryen-206
-              role: principal
+              role: perpetrator
             - person: person-mirri-maz-duur
-              role: principal
+              role: agent
             - person: person-jorah-mormont
               role: witness
         properties:

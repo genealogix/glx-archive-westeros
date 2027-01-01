@@ -3,7 +3,7 @@ assertions:
         subject:
             person: person-tyrion-lannister
         property: description
-        value: Annulled by Lord Tywin Lannister
+        value: First marriage, to Tysha, annulled by Lord Tywin Lannister
         confidence: high
         status: proven
         citations:

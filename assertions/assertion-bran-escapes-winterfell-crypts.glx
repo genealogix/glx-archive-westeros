@@ -2,7 +2,7 @@ assertions:
     assertion-bran-escapes-winterfell-crypts:
         subject:
             person: person-brandon-stark-bran
-        property: status
+        property: description
         value: Escaped the Sack of Winterfell by hiding in the crypts with Rickon, Hodor, Osha, Meera Reed, and Jojen Reed
         confidence: high
         status: proven

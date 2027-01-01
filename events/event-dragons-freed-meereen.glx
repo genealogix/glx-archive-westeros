@@ -1,7 +1,7 @@
 events:
     event-dragons-freed-meereen:
         title: Dragons Freed in Meereen
-        type: battle
+        type: event
         place: place-meereen
         date: "300"
         participants:

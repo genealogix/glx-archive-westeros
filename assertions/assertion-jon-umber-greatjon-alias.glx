@@ -1,7 +1,7 @@
 assertions:
     assertion-jon-umber-greatjon-alias:
         subject:
-            person: person-jon-umber-greatjon
+            person: person-greatjon-umber
         property: alias
         value: The Greatjon
         confidence: high

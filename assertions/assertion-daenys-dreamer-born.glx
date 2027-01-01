@@ -1,7 +1,7 @@
 assertions:
     assertion-daenys-dreamer-born:
         subject:
-            event: event-84e73b7e
+            event: event-birth-daenys-targaryen
         property: date
         value: BEF -126
         confidence: medium

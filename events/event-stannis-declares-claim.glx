@@ -1,7 +1,7 @@
 events:
     event-stannis-declares-claim:
         title: Stannis Declares His Claim
-        type: coronation
+        type: announcement
         place: place-dragonstone
         date: "299"
         participants:

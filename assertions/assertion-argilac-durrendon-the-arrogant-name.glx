@@ -3,10 +3,10 @@ assertions:
         subject:
             person: person-argilac-durrendon-the-arrogant
         property: name
-        value: Argilac 'The Arrogant' Durrendon
+        value: Argilac 'The Arrogant' Durrandon
         confidence: medium
         status: accepted
         citations:
             - citation-agot-appendix
             - citation-myheritage-gedcom
-        notes: Imported from GEDCOM. Verify against novel appendix.
+        notes: Imported from GEDCOM. Verify against novel appendix. The import spelled the surname 'Durrendon'.

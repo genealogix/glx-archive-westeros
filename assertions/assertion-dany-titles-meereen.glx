@@ -1,7 +1,7 @@
 assertions:
     assertion-dany-titles-meereen:
         subject:
-            person: person-daenerys-targaryen-304
+            person: person-daenerys-targaryen-206
         property: title
         value: Queen of Meereen, Mother of Dragons, Breaker of Chains, Daenerys Stormborn the Unburnt
         confidence: high

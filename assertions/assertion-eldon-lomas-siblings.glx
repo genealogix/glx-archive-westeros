@@ -1,0 +1,12 @@
+assertions:
+    assertion-eldon-lomas-siblings:
+        subject:
+            relationship: rel-sibling-estermont-eldon-lomas
+        participant:
+            person: person-eldon-estermont
+            role: sibling
+        confidence: medium
+        status: accepted
+        citations:
+            - citation-acok-appendix
+        notes: ACOK Appendix lists 'SER ELDON ESTERMONT, an uncle' of Renly and 'SER LOMAS ESTERMONT, an uncle' of Stannis.

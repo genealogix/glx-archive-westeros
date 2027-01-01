@@ -13,7 +13,7 @@ events:
               role: commander
             - person: person-jorah-mormont
               role: advisor
-            - person: person-arstan-whitebeard
+            - person: person-barristan-selmy
               role: advisor
             - person: person-missandei
               role: witness

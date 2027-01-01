@@ -3,7 +3,7 @@ assertions:
         subject:
             person: person-quentyn-martell
         property: description
-        value: Partial Targaryen blood through his mother Mellario of Norvos
+        value: Believed he had Targaryen blood and could tame the dragons
         confidence: medium
         status: speculative
         citations:

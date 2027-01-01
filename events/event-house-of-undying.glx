@@ -1,7 +1,7 @@
 events:
     event-house-of-undying:
         title: Daenerys in the House of the Undying
-        type: trial
+        type: event
         place: place-house-of-the-undying
         date: "299"
         participants:

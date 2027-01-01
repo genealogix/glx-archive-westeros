@@ -7,5 +7,6 @@ assertions:
         confidence: high
         status: accepted
         citations:
+            - citation-twoiaf-targaryen
             - citation-agot-appendix
-        notes: 'Verified against AGOT Appendix. Source text: {PRINCESS RHAENYS}, a young girl'
+        notes: 'Verified against TWOIAF, The Targaryen Kings section. Source text: a younger sister, Rhaenys'

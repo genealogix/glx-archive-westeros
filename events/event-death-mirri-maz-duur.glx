@@ -2,12 +2,12 @@ events:
     event-death-mirri-maz-duur:
         title: Death of Mirri Maz Duur
         type: death
-        date: "298"
+        date: "299"
         participants:
             - person: person-mirri-maz-duur
-              role: subject
-            - person: person-daenerys-targaryen-206
               role: principal
+            - person: person-daenerys-targaryen-206
+              role: perpetrator
         properties:
             cause: Burned alive on Khal Drogo's funeral pyre
             description: Mirri Maz Duur was bound to Khal Drogo's funeral pyre by Daenerys as punishment for the bloodmagic that left Drogo mindless and killed Daenerys's unborn son Rhaego. She was alive when the pyre was lit, screaming and then falling silent as the flames consumed her.

@@ -5,5 +5,5 @@ events:
         participants:
             - person: person-maegor-targaryen-i
               role: subject
-            - person: person-jeyne-westerling
+            - person: person-jeyne-westerling-wife-of-maegor
               role: subject

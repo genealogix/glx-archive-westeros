@@ -2,8 +2,8 @@ assertions:
     assertion-arya-needle-gift:
         subject:
             person: person-arya-stark
-        property: possession
-        value: Needle — a slender braavo-style sword gifted by Jon Snow
+        property: description
+        value: Owns Needle — a slender braavo-style sword gifted by Jon Snow
         confidence: high
         status: proven
         citations:

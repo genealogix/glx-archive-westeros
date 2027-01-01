@@ -1,6 +1,7 @@
 persons:
     person-rhaenys-targaryen-208:
         properties:
+            cause_of_death: Slain during the Sack of King's Landing
             external_ids:
                 - MH:I208
             house: Targaryen
@@ -11,5 +12,5 @@ persons:
                 value: Rhaenys Targaryen
             sex: female
             title:
-                - value: Queen
-        notes: Sister-wife of Aegon the Conqueror. Mother of Aenys I.
+                - value: Princess
+        notes: Daughter of Prince Rhaegar Targaryen and Princess Elia Martell. A young girl, slain during the Sack of King's Landing.

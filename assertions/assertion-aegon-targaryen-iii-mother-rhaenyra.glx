@@ -1,0 +1,12 @@
+assertions:
+    assertion-aegon-targaryen-iii-mother-rhaenyra:
+        subject:
+            relationship: rel-pc-rhaenyra-aegon-targaryen-iii
+        participant:
+            person: person-rhaenyra
+            role: parent
+        confidence: high
+        status: accepted
+        citations:
+            - citation-agot-appendix
+        notes: AGOT Appendix lists '131-157 Aegon III the Dragonbane, Rhaenyra's son'.

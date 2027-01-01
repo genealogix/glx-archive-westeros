@@ -2,7 +2,7 @@ assertions:
     assertion-asha-greyjoy-captive-stannis:
         subject:
             person: person-asha-greyjoy
-        property: location
+        property: description
         value: Captive of Stannis Baratheon, crofter's village camp
         confidence: high
         status: proven

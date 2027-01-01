@@ -2,7 +2,7 @@ assertions:
     assertion-jaime-lannister-captive-acok:
         subject:
             person: person-jaime-lannister
-        property: status
+        property: description
         value: captive at Riverrun
         confidence: high
         status: accepted

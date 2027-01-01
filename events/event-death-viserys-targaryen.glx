@@ -6,12 +6,15 @@ events:
         date: "298"
         participants:
             - person: person-viserys-targaryen-iii
-              role: subject
+              role: principal
             - person: person-khal-drogo
               role: perpetrator
-            - person: person-daenerys-targaryen-304
+            - person: person-daenerys-targaryen-206
+              role: witness
+            - person: person-jorah-mormont
               role: witness
         properties:
             also_known_as: The Golden Crown
             cause: Molten gold poured over the head
             description: Viserys Targaryen drew a sword inside the sacred city of Vaes Dothrak (forbidden), threatened Daenerys and her unborn child, and demanded his crown. Khal Drogo fulfilled the promise of a 'golden crown' by pouring molten gold from a melted medallion belt over Viserys's head, burning him to death. No blood was shed, thus technically not violating the prohibition against bloodshed in the sacred city. Drogo's bloodriders Cohollo, Haggo, and Qotho held Viserys while Drogo poured the gold.
+        notes: 'Viserys''s last words were ''I am the dragon, and I will be crowned!'' Dany thought: ''He was no dragon. Fire cannot kill a dragon.'' No blood was spilled, fulfilling the sacred prohibition on bloodshed in Vaes Dothrak. This freed Daenerys from her brother''s control and her fear of him.'

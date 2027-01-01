@@ -6,6 +6,6 @@ relationships:
               role: spouse
             - person: person-sansa-stark
               role: spouse
+        start_event: event-marriage-tyrion-lannister-and-sansa-stark
         properties:
             context: Forced marriage arranged by Lord Tywin Lannister to secure Lannister claim to Winterfell. Reportedly never consummated.
-            started_on: "299"

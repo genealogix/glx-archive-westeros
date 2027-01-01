@@ -1,7 +1,7 @@
 assertions:
     assertion-daenys-dreamer-title:
         subject:
-            person: person-daenys-the-dreamer
+            person: person-daenys-targaryen
         property: title
         value: Lady of Dragonstone
         confidence: high

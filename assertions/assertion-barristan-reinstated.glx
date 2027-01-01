@@ -2,7 +2,7 @@ assertions:
     assertion-barristan-reinstated:
         subject:
             person: person-barristan-selmy
-        property: role
+        property: description
         value: Reinstated as Daenerys Targaryen's sworn knight after confessing his true identity and motivations
         confidence: high
         status: proven

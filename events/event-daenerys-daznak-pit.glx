@@ -5,7 +5,7 @@ events:
         place: place-meereen
         date: "300"
         participants:
-            - person: person-daenerys-targaryen-304
+            - person: person-daenerys-targaryen-206
               role: principal
             - person: person-barristan-selmy
               role: witness

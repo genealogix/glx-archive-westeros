@@ -1,12 +1,12 @@
 events:
     event-tragedy-summerhall:
         title: The Tragedy at Summerhall
-        type: death
+        type: cataclysm
         place: place-summerhall
         date: "259"
         participants:
             - person: person-aegon-targaryen-v
-              role: subject
+              role: victim
             - person: person-jenny-of-oldstones
               role: participant
         properties:

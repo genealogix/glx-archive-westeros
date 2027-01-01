@@ -1,7 +1,7 @@
 assertions:
     assertion-dany-alias-mhysa:
         subject:
-            person: person-daenerys-targaryen-304
+            person: person-daenerys-targaryen-206
         property: alias
         value: Mhysa
         confidence: high

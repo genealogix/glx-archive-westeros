@@ -2,7 +2,7 @@ assertions:
     assertion-jaime-qyburn-treatment:
         subject:
             person: person-jaime-lannister
-        property: medical_treatment
+        property: description
         value: Qyburn cleaned and saved the stump at Harrenhal, refusing to amputate the arm
         confidence: high
         status: proven

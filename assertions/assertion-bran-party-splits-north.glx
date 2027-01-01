@@ -2,7 +2,7 @@ assertions:
     assertion-bran-party-splits-north:
         subject:
             person: person-brandon-stark-bran
-        property: status
+        property: description
         value: Departed Winterfell north with Hodor, Meera Reed, and Jojen Reed; Rickon departed east with Osha
         confidence: high
         status: proven

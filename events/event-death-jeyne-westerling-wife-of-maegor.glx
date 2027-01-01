@@ -1,0 +1,7 @@
+events:
+    event-death-jeyne-westerling-wife-of-maegor:
+        title: Death of Jeyne Westerling
+        type: death
+        participants:
+            - person: person-jeyne-westerling-wife-of-maegor
+              role: principal

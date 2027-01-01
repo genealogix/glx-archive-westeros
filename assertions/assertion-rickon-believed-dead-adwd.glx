@@ -2,7 +2,7 @@ assertions:
     assertion-rickon-believed-dead-adwd:
         subject:
             person: person-rickon-stark
-        property: status
+        property: description
         value: believed dead
         confidence: high
         status: proven

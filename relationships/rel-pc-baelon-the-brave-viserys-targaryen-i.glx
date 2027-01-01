@@ -1,0 +1,8 @@
+relationships:
+    rel-pc-baelon-the-brave-viserys-targaryen-i:
+        type: parent_child
+        participants:
+            - person: person-baelon-the-brave
+              role: parent
+            - person: person-viserys-targaryen-i
+              role: child

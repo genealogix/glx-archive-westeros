@@ -1,9 +1,10 @@
 assertions:
     assertion-brienne-father-tarth:
         subject:
-            person: person-brienne-tarth
-        property: description
-        value: Father is Selwyn of Tarth, Lord of Evenfall Hall; Tarth is known as the Sapphire Isle
+            relationship: rel-pc-selwyn-tarth-brienne-tarth
+        participant:
+            person: person-selwyn-tarth
+            role: parent
         confidence: high
         status: proven
         citations:

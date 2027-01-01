@@ -2,7 +2,7 @@ assertions:
     assertion-arya-kills-dareon:
         subject:
             person: person-arya-stark
-        property: event
+        property: description
         value: Killed Dareon the singer (Night's Watch deserter) in Braavos
         confidence: high
         status: proven

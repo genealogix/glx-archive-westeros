@@ -1,9 +1,10 @@
 assertions:
     assertion-littlefinger-ward-of-tully:
         subject:
+            relationship: rel-ward-littlefinger-tully
+        participant:
             person: person-petyr-baelish
-        property: description
-        value: Ward of Hoster Tully at Riverrun; childhood with Catelyn and Lysa
+            role: ward
         confidence: high
         status: accepted
         citations:

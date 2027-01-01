@@ -3,7 +3,7 @@ assertions:
         subject:
             person: person-aelinor-targaryen
         property: name
-        value: Aelinor Targaryen
+        value: Aelinor Penrose
         confidence: high
         status: accepted
         citations:

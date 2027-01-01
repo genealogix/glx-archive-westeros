@@ -1,7 +1,7 @@
 assertions:
     assertion-daenerys-is-prince-promised:
         subject:
-            person: person-daenerys-targaryen-304
+            person: person-daenerys-targaryen-206
         property: title
         value: The Prince That Was Promised / Azor Ahai reborn
         confidence: medium

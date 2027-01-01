@@ -3,7 +3,7 @@ assertions:
         subject:
             person: person-osha
         property: description
-        value: Beyond the Wall (wildling)
+        value: Wildling from beyond the Wall
         confidence: high
         status: proven
         citations:

@@ -1,9 +1,10 @@
 assertions:
     assertion-aemon-targaryen-identity:
         subject:
-            person: person-aemon-targaryen
-        property: lineage
-        value: Aemon Targaryen, son of Maekar I, brother of Aegon V
+            relationship: rel-pc-maekar-targaryen-i-aemon-targaryen
+        participant:
+            person: person-maekar-targaryen-i
+            role: parent
         confidence: high
         status: proven
         citations:

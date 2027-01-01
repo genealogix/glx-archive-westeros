@@ -2,7 +2,7 @@ assertions:
     assertion-roose-bolton-treachery-signs:
         subject:
             person: person-roose-bolton
-        property: allegiance
+        property: description
         value: Signs of Roose Bolton's divided loyalty and approaching treachery are apparent at Harrenhal
         confidence: medium
         status: speculative

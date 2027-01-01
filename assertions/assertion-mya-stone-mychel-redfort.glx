@@ -3,7 +3,7 @@ assertions:
         subject:
             person: person-mya-stone
         property: description
-        value: Mychel Redfort (squire to Ser Lyn Corbray)
+        value: In love with Mychel Redfort, squire to Ser Lyn Corbray
         confidence: high
         status: accepted
         citations:

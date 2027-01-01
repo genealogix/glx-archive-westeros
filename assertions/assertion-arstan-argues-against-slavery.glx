@@ -1,7 +1,7 @@
 assertions:
     assertion-arstan-argues-against-slavery:
         subject:
-            person: person-arstan-whitebeard
+            person: person-barristan-selmy
         property: description
         value: Argued against buying Unsullied on the grounds that slavery is abominated by both old gods and new, and would damage Daenerys's cause in Westeros
         confidence: high

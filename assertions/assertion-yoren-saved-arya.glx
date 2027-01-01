@@ -2,7 +2,7 @@ assertions:
     assertion-yoren-saved-arya:
         subject:
             person: person-yoren
-        property: role
+        property: description
         value: rescued Arya Stark from the crowd at Ned's execution and began smuggling her north
         confidence: high
         status: proven
